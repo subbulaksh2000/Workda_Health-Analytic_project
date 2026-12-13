@@ -1,0 +1,421 @@
+ParticipantID,Site,StudyArm,Age,Sex,BaselineScore,Week4Score,Week8Score,Week12Score,Completed,DropoutReason,AdherencePercent,AnyAdverseEvent,RescueMedicationDays
+WKX-1001,Site 03 Kochi,WKX-208,75,Female,61.7,58.6,41.7,51.6,Yes,,94,No,5
+WKX-1002,Site 02 Hyderabad,Placebo,40,Female,52.0,48.9,52.7,60.2,Yes,,93,Yes,7
+WKX-1003,Site 03 Kochi,WKX-208,58,Male,62.4,,,,No,Adverse event,,Yes,5
+WKX-1004,Site 04 Jaipur,Placebo,51,Female,45.9,42.4,,,No,Withdrew consent,91,No,7
+WKX-1005,Site 01 Pune,WKX-208,31,Male,55.9,37.9,31.4,20.1,Yes,,85,No,8
+WKX-1006,Site 03 Kochi,Placebo,49,Male,61.1,52.4,53.6,48.5,Yes,,86,No,13
+WKX-1007,Site 01 Pune,Placebo,50,Male,47.2,38.6,45.5,33.6,Yes,,93,No,7
+WKX-1008,Site 01 Pune,WKX-208,54,Female,47.7,50.5,38.1,38.7,Yes,,90,No,1
+WKX-1009,Site 01 Pune,WKX-208,61,Female,60.1,50.1,41.6,46.9,Yes,,97,No,2
+WKX-1010,Site 02 Hyderabad,Placebo,56,Male,70.9,70.9,64.9,58.6,Yes,,91,No,5
+WKX-1011,Site 03 Kochi,WKX-208,52,Male,68.1,67.2,47.9,57.0,Yes,,77,No,2
+WKX-1012,Site 04 Jaipur,Placebo,55,Male,77.6,80.0,73.5,67.2,Yes,,95,Yes,5
+WKX-1013,Site 01 Pune,Placebo,46,Male,63.0,,,,No,Adverse event,,Yes,7
+WKX-1014,Site 01 Pune,WKX-208,66,Female,56.4,59.3,54.6,56.6,Yes,,73,No,5
+WKX-1015,Site 03 Kochi,WKX-208,53,Male,64.6,62.4,48.9,,No,Lost to follow-up,96,No,4
+WKX-1016,Site 02 Hyderabad,WKX-208,30,Female,77.7,76.4,74.3,68.3,Yes,,93,Yes,0
+WKX-1017,Site 01 Pune,WKX-208,46,Female,53.0,38.7,35.0,22.8,Yes,,100,No,5
+WKX-1018,Site 02 Hyderabad,WKX-208,62,Male,77.2,67.2,65.3,70.9,Yes,,72,No,6
+WKX-1019,Site 01 Pune,WKX-208,49,Female,53.1,42.6,19.4,26.7,Yes,,100,Yes,3
+WKX-1020,Site 04 Jaipur,Placebo,53,Female,42.2,36.6,32.1,33.5,Yes,,81,No,9
+WKX-1021,Site 04 Jaipur,Placebo,60,Male,59.1,,,,No,Lost to follow-up,,No,7
+WKX-1022,Site 02 Hyderabad,Placebo,57,Female,57.1,56.9,49.6,43.4,Yes,,97,No,7
+WKX-1023,Site 03 Kochi,WKX-208,48,Male,60.1,53.7,60.6,51.0,Yes,,77,No,2
+WKX-1024,Site 01 Pune,Placebo,58,Male,66.1,62.8,62.6,69.7,Yes,,92,No,5
+WKX-1025,Site 01 Pune,WKX-208,56,Male,59.6,56.0,55.0,53.4,Yes,,95,Yes,3
+WKX-1026,Site 02 Hyderabad,Placebo,51,Female,67.8,77.7,60.5,76.3,Yes,,73,Yes,12
+WKX-1027,Site 03 Kochi,Placebo,54,Female,66.3,60.2,44.6,49.9,Yes,,85,Yes,8
+WKX-1028,Site 04 Jaipur,WKX-208,54,Female,58.6,47.1,37.8,31.3,Yes,,84,No,3
+WKX-1029,Site 01 Pune,WKX-208,43,Female,57.5,48.9,,,No,Adverse event,100,Yes,5
+WKX-1030,Site 02 Hyderabad,Placebo,52,Male,64.1,53.8,54.7,46.2,Yes,,81,No,6
+WKX-1031,Site 03 Kochi,Placebo,46,Male,62.2,53.8,,,No,Lost to follow-up,89,No,2
+WKX-1032,Site 04 Jaipur,WKX-208,49,Female,80.2,68.4,65.6,63.4,Yes,,84,No,3
+WKX-1033,Site 01 Pune,WKX-208,55,Female,66.0,,,,No,Adverse event,,Yes,2
+WKX-1034,Site 02 Hyderabad,Placebo,51,Female,53.6,48.9,62.7,52.5,Yes,,88,No,13
+WKX-1035,Site 03 Kochi,Placebo,34,Female,72.2,65.2,64.2,75.5,Yes,,100,Yes,7
+WKX-1036,Site 03 Kochi,Placebo,44,Female,68.3,61.2,63.6,53.2,Yes,,84,No,6
+WKX-1037,Site 01 Pune,WKX-208,51,Male,63.9,65.3,46.0,47.9,Yes,,79,No,9
+WKX-1038,Site 02 Hyderabad,WKX-208,46,Female,66.1,54.3,54.1,44.8,Yes,,91,No,4
+WKX-1039,Site 03 Kochi,Placebo,57,Male,69.8,68.6,62.4,64.2,Yes,,90,No,2
+WKX-1040,Site 04 Jaipur,Placebo,47,Female,63.1,62.3,56.1,54.2,Yes,,96,Yes,9
+WKX-1041,Site 01 Pune,Placebo,64,Male,62.5,58.0,59.9,57.8,Yes,,91,No,7
+WKX-1042,Site 04 Jaipur,Placebo,66,Female,53.7,47.9,43.6,50.9,Yes,,100,No,9
+WKX-1043,Site 03 Kochi,Placebo,65,Male,56.9,56.3,63.8,76.5,Yes,,77,No,10
+WKX-1044,Site 04 Jaipur,WKX-208,32,Male,52.6,42.9,36.8,25.5,Yes,,86,No,3
+WKX-1045,Site 01 Pune,Placebo,55,Male,63.1,63.0,65.4,67.7,Yes,,99,No,8
+WKX-1046,Site 02 Hyderabad,Placebo,42,Male,61.0,53.7,57.7,58.4,Yes,,90,Yes,10
+WKX-1047,Site 03 Kochi,WKX-208,71,Female,73.2,60.2,61.9,59.8,Yes,,83,Yes,2
+WKX-1048,Site 04 Jaipur,WKX-208,38,Female,76.5,72.4,62.7,60.4,Yes,,99,Yes,2
+WKX-1049,Site 01 Pune,Placebo,62,Male,78.2,78.9,66.1,68.9,Yes,,88,No,5
+WKX-1050,Site 02 Hyderabad,WKX-208,58,Male,70.4,57.8,60.7,54.2,Yes,,89,No,4
+WKX-1051,Site 03 Kochi,WKX-208,50,Female,59.5,51.5,42.5,42.0,Yes,,87,No,3
+WKX-1052,Site 04 Jaipur,Placebo,49,Female,50.0,35.3,33.5,21.9,Yes,,97,No,7
+WKX-1053,Site 01 Pune,WKX-208,50,Female,68.9,56.9,64.7,53.5,Yes,,97,No,5
+WKX-1054,Site 02 Hyderabad,WKX-208,63,Male,56.3,51.0,52.1,45.9,Yes,,93,No,6
+WKX-1055,Site 03 Kochi,WKX-208,53,Female,46.9,46.4,34.9,36.4,Yes,,97,No,2
+WKX-1056,Site 01 Pune,Placebo,68,Female,66.4,53.9,49.5,47.8,Yes,,76,No,6
+WKX-1057,Site 01 Pune,Placebo,49,Female,52.3,48.2,48.3,47.8,Yes,,88,No,7
+WKX-1058,Site 02 Hyderabad,WKX-208,49,Female,66.6,65.6,62.8,62.5,Yes,,83,Yes,1
+WKX-1059,Site 03 Kochi,Placebo,56,Female,72.1,63.3,58.5,60.1,Yes,,86,Yes,7
+WKX-1060,Site 04 Jaipur,Placebo,64,Female,62.6,69.2,57.6,60.9,Yes,,82,No,9
+WKX-1061,Site 01 Pune,Placebo,62,Female,79.3,79.7,79.0,65.0,Yes,,100,No,10
+WKX-1062,Site 02 Hyderabad,WKX-208,64,Male,81.2,68.9,78.0,60.7,Yes,,100,No,2
+WKX-1063,Site 03 Kochi,WKX-208,59,Female,76.1,71.2,51.7,46.2,Yes,,85,No,3
+WKX-1064,Site 04 Jaipur,Placebo,73,Male,65.2,68.1,63.1,,No,Lack of effect,96,No,12
+WKX-1065,Site 03 Kochi,Placebo,48,Male,54.9,46.0,36.0,30.0,Yes,,88,No,7
+WKX-1066,Site 02 Hyderabad,WKX-208,43,Male,60.3,53.1,40.6,40.7,Yes,,93,No,3
+WKX-1067,Site 03 Kochi,Placebo,42,Male,61.6,58.3,47.0,43.8,Yes,,82,No,10
+WKX-1068,Site 04 Jaipur,WKX-208,65,Female,59.6,44.3,39.5,39.9,Yes,,81,No,3
+WKX-1069,Site 03 Kochi,WKX-208,57,Male,70.1,61.5,50.2,44.0,Yes,,80,No,4
+WKX-1070,Site 02 Hyderabad,WKX-208,44,Female,65.2,60.3,60.5,58.9,Yes,,86,No,6
+WKX-1071,Site 03 Kochi,WKX-208,48,Female,64.6,62.5,53.1,51.2,Yes,,79,No,5
+WKX-1072,Site 01 Pune,WKX-208,75,Female,71.1,67.3,62.9,65.9,Yes,,94,Yes,4
+WKX-1073,Site 01 Pune,Placebo,57,Female,59.6,56.1,42.2,52.9,Yes,,76,No,12
+WKX-1074,Site 04 Jaipur,Placebo,75,Male,50.2,53.3,43.8,40.6,Yes,,96,No,7
+WKX-1075,Site 03 Kochi,WKX-208,52,Male,83.2,77.9,73.6,73.1,Yes,,74,No,6
+WKX-1076,Site 04 Jaipur,WKX-208,55,Female,52.7,40.8,32.4,31.5,Yes,,76,Yes,3
+WKX-1077,Site 01 Pune,Placebo,52,Male,60.8,55.9,52.8,43.3,Yes,,91,Yes,4
+WKX-1078,Site 03 Kochi,WKX-208,52,Female,64.3,60.4,50.2,51.6,Yes,,95,Yes,5
+WKX-1079,Site 03 Kochi,WKX-208,50,Female,74.4,64.5,58.3,58.6,Yes,,82,No,5
+WKX-1080,Site 04 Jaipur,WKX-208,71,Female,49.0,42.6,30.5,26.6,Yes,,97,No,7
+WKX-1081,Site 01 Pune,Placebo,57,Male,55.0,44.9,37.6,37.8,Yes,,92,No,8
+WKX-1082,Site 02 Hyderabad,Placebo,61,Male,63.1,53.0,54.1,,No,Withdrew consent,92,No,9
+WKX-1083,Site 03 Kochi,WKX-208,40,Female,56.2,44.4,45.4,,No,Lack of effect,86,Yes,4
+WKX-1084,Site 04 Jaipur,Placebo,39,Female,50.2,45.2,34.8,40.9,Yes,,82,No,5
+WKX-1085,Site 01 Pune,WKX-208,71,Female,59.8,45.5,40.7,32.7,Yes,,86,Yes,4
+WKX-1086,Site 03 Kochi,WKX-208,37,Female,51.6,46.0,39.9,35.2,Yes,,92,No,3
+WKX-1087,Site 04 Jaipur,WKX-208,52,Male,64.2,57.2,44.5,43.0,Yes,,87,Yes,2
+WKX-1088,Site 04 Jaipur,WKX-208,47,Female,59.9,44.0,45.9,47.0,Yes,,93,No,6
+WKX-1089,Site 01 Pune,WKX-208,51,Female,81.1,78.0,76.0,71.6,Yes,,87,No,9
+WKX-1090,Site 04 Jaipur,Placebo,54,Female,63.0,54.9,51.1,50.1,Yes,,96,Yes,7
+WKX-1091,Site 03 Kochi,Placebo,60,Female,63.5,71.4,60.5,79.9,Yes,,97,No,8
+WKX-1092,Site 04 Jaipur,WKX-208,56,Female,68.0,63.8,60.1,61.4,Yes,,93,Yes,3
+WKX-1093,Site 01 Pune,WKX-208,72,Female,64.6,66.5,51.9,,No,Adverse event,92,Yes,6
+WKX-1094,Site 02 Hyderabad,WKX-208,44,Female,62.2,61.0,59.4,40.3,Yes,,94,No,9
+WKX-1095,Site 03 Kochi,Placebo,58,Male,73.2,59.3,53.6,51.7,Yes,,91,No,8
+WKX-1096,Site 02 Hyderabad,WKX-208,60,Female,61.1,60.5,46.3,50.3,Yes,,81,No,9
+WKX-1097,Site 01 Pune,WKX-208,59,Female,63.8,57.3,54.6,56.8,Yes,,85,No,5
+WKX-1098,Site 04 Jaipur,WKX-208,54,Male,64.0,,,,No,Adverse event,,Yes,3
+WKX-1099,Site 03 Kochi,Placebo,65,Female,55.3,55.2,61.4,55.4,Yes,,67,No,10
+WKX-1100,Site 04 Jaipur,WKX-208,56,Female,70.4,62.7,63.8,54.5,Yes,,85,Yes,6
+WKX-1101,Site 01 Pune,Placebo,53,Female,70.5,64.7,55.3,59.1,Yes,,94,Yes,14
+WKX-1102,Site 02 Hyderabad,Placebo,51,Male,62.2,,,,No,Withdrew consent,,Yes,4
+WKX-1103,Site 03 Kochi,WKX-208,50,Female,67.7,64.7,49.7,56.6,Yes,,89,Yes,7
+WKX-1104,Site 04 Jaipur,Placebo,54,Female,60.8,57.6,64.4,67.9,Yes,,74,No,6
+WKX-1105,Site 01 Pune,Placebo,65,Male,74.6,72.3,,,No,Lack of effect,77,No,7
+WKX-1106,Site 02 Hyderabad,Placebo,58,Male,57.0,56.6,53.9,46.4,Yes,,95,No,5
+WKX-1107,Site 01 Pune,Placebo,45,Female,63.3,,,,No,Lack of effect,,No,10
+WKX-1108,Site 01 Pune,WKX-208,49,Male,65.1,56.7,49.3,45.1,Yes,,93,No,7
+WKX-1109,Site 01 Pune,WKX-208,57,Male,65.2,65.7,56.6,60.4,Yes,,75,No,2
+WKX-1110,Site 01 Pune,Placebo,61,Female,61.2,63.1,62.2,60.0,Yes,,81,No,12
+WKX-1111,Site 03 Kochi,WKX-208,65,Male,71.5,61.2,50.9,51.9,Yes,,86,Yes,2
+WKX-1112,Site 04 Jaipur,Placebo,52,Female,67.8,60.3,57.1,60.8,Yes,,94,No,3
+WKX-1113,Site 03 Kochi,Placebo,47,Female,65.7,49.7,58.9,41.6,Yes,,100,No,6
+WKX-1114,Site 02 Hyderabad,Placebo,51,Male,66.8,,,,No,Lack of effect,,No,3
+WKX-1115,Site 03 Kochi,WKX-208,37,Female,57.4,44.3,42.7,44.7,Yes,,93,No,9
+WKX-1116,Site 04 Jaipur,WKX-208,43,Male,72.2,52.9,49.1,,No,Lack of effect,80,Yes,5
+WKX-1117,Site 01 Pune,WKX-208,47,Female,68.0,63.6,63.2,60.3,Yes,,82,Yes,4
+WKX-1118,Site 02 Hyderabad,Placebo,44,Female,49.4,46.3,54.9,54.3,Yes,,100,No,8
+WKX-1119,Site 03 Kochi,WKX-208,51,Female,59.7,51.7,,,No,Lost to follow-up,89,No,4
+WKX-1120,Site 04 Jaipur,WKX-208,52,Female,61.4,51.7,37.7,27.0,Yes,,86,Yes,7
+WKX-1121,Site 02 Hyderabad,Placebo,30,Female,74.7,72.5,61.3,65.2,Yes,,85,No,5
+WKX-1122,Site 01 Pune,Placebo,59,Female,61.1,51.8,62.8,40.5,Yes,,97,No,7
+WKX-1123,Site 02 Hyderabad,Placebo,62,Male,76.7,74.7,64.2,75.9,Yes,,79,No,5
+WKX-1124,Site 04 Jaipur,Placebo,61,Female,50.0,54.2,42.0,43.5,Yes,,83,No,6
+WKX-1125,Site 01 Pune,Placebo,46,Female,67.9,61.5,59.1,52.0,Yes,,92,No,14
+WKX-1126,Site 04 Jaipur,Placebo,57,Female,56.6,50.8,49.3,50.8,Yes,,97,No,8
+WKX-1127,Site 04 Jaipur,WKX-208,42,Male,92.0,82.8,83.2,87.8,Yes,,71,No,3
+WKX-1128,Site 04 Jaipur,Placebo,41,Female,52.3,41.5,47.2,53.0,Yes,,78,No,13
+WKX-1129,Site 01 Pune,WKX-208,73,Female,68.3,58.5,55.1,50.5,Yes,,93,No,5
+WKX-1130,Site 01 Pune,Placebo,55,Female,78.9,66.6,53.3,59.1,Yes,,89,Yes,6
+WKX-1131,Site 01 Pune,WKX-208,55,Male,72.5,75.9,53.7,63.2,Yes,,90,No,6
+WKX-1132,Site 04 Jaipur,WKX-208,56,Female,57.5,49.9,50.6,44.4,Yes,,90,No,5
+WKX-1133,Site 01 Pune,WKX-208,58,Female,45.7,36.1,34.2,25.7,Yes,,93,Yes,5
+WKX-1134,Site 02 Hyderabad,Placebo,34,Male,73.8,73.1,77.5,79.6,Yes,,82,No,8
+WKX-1135,Site 03 Kochi,Placebo,52,Male,42.6,30.6,28.0,34.9,Yes,,81,No,6
+WKX-1136,Site 04 Jaipur,WKX-208,43,Male,58.1,55.7,53.8,40.7,Yes,,83,No,4
+WKX-1137,Site 03 Kochi,Placebo,48,Male,62.4,60.1,,,No,Lost to follow-up,81,No,4
+WKX-1138,Site 02 Hyderabad,WKX-208,41,Male,58.4,45.1,42.6,31.0,Yes,,95,Yes,5
+WKX-1139,Site 03 Kochi,WKX-208,47,Female,77.7,71.6,71.3,56.9,Yes,,68,No,6
+WKX-1140,Site 03 Kochi,WKX-208,74,Female,70.2,64.0,60.5,47.4,Yes,,100,No,4
+WKX-1141,Site 01 Pune,Placebo,30,Female,70.2,67.2,57.7,66.0,Yes,,77,No,6
+WKX-1142,Site 02 Hyderabad,Placebo,55,Female,58.6,63.5,59.2,59.4,Yes,,86,No,5
+WKX-1143,Site 03 Kochi,WKX-208,53,Male,58.1,58.1,53.9,57.0,Yes,,85,No,3
+WKX-1144,Site 01 Pune,WKX-208,47,Female,68.7,56.8,47.7,56.7,Yes,,82,No,3
+WKX-1145,Site 01 Pune,WKX-208,48,Male,50.6,44.0,33.8,31.5,Yes,,81,No,1
+WKX-1146,Site 03 Kochi,WKX-208,52,Female,77.8,65.7,57.7,60.0,Yes,,75,No,3
+WKX-1147,Site 01 Pune,WKX-208,56,Male,60.6,47.8,32.7,35.0,Yes,,98,No,4
+WKX-1148,Site 04 Jaipur,Placebo,37,Female,74.7,80.6,65.6,53.1,Yes,,99,No,2
+WKX-1149,Site 01 Pune,WKX-208,32,Female,40.1,33.4,28.2,16.8,Yes,,92,No,6
+WKX-1150,Site 02 Hyderabad,Placebo,46,Male,57.5,46.8,,,No,Withdrew consent,90,Yes,6
+WKX-1151,Site 03 Kochi,WKX-208,38,Female,53.9,,,,No,Adverse event,,Yes,4
+WKX-1152,Site 04 Jaipur,Placebo,62,Male,61.1,47.9,51.2,47.3,Yes,,80,Yes,4
+WKX-1153,Site 02 Hyderabad,WKX-208,49,Male,68.1,58.7,56.8,59.8,Yes,,97,No,5
+WKX-1154,Site 02 Hyderabad,WKX-208,62,Female,59.2,46.6,39.2,27.6,Yes,,92,Yes,8
+WKX-1155,Site 03 Kochi,Placebo,48,Female,55.4,56.1,,,No,Lack of effect,100,No,15
+WKX-1156,Site 01 Pune,WKX-208,62,Male,57.5,48.2,54.5,43.9,Yes,,82,Yes,8
+WKX-1157,Site 01 Pune,WKX-208,71,Female,47.3,45.3,32.0,37.6,Yes,,96,No,4
+WKX-1158,Site 02 Hyderabad,WKX-208,57,Female,62.1,,,,No,Lost to follow-up,,No,8
+WKX-1159,Site 03 Kochi,WKX-208,59,Male,68.9,64.0,46.7,37.5,Yes,,100,Yes,6
+WKX-1160,Site 04 Jaipur,Placebo,58,Male,61.9,55.4,48.9,58.5,Yes,,82,No,9
+WKX-1161,Site 03 Kochi,WKX-208,47,Male,63.1,49.3,42.8,34.3,Yes,,96,No,3
+WKX-1162,Site 02 Hyderabad,WKX-208,31,Female,62.4,63.6,57.0,58.4,Yes,,96,No,4
+WKX-1163,Site 03 Kochi,Placebo,48,Male,61.2,54.4,48.7,36.3,Yes,,95,Yes,8
+WKX-1164,Site 01 Pune,WKX-208,64,Female,55.4,46.4,36.7,27.5,Yes,,90,No,3
+WKX-1165,Site 01 Pune,Placebo,69,Female,66.9,64.5,66.6,58.5,Yes,,78,Yes,7
+WKX-1166,Site 02 Hyderabad,Placebo,52,Male,53.8,53.8,42.5,47.7,Yes,,85,No,16
+WKX-1167,Site 03 Kochi,Placebo,51,Female,60.1,51.7,46.2,49.4,Yes,,82,No,10
+WKX-1168,Site 04 Jaipur,Placebo,49,Male,67.9,63.2,68.5,64.4,Yes,,93,No,2
+WKX-1169,Site 01 Pune,Placebo,56,Male,59.0,67.8,62.8,58.8,Yes,,86,No,10
+WKX-1170,Site 02 Hyderabad,Placebo,35,Female,70.4,62.7,57.5,49.0,Yes,,90,No,6
+WKX-1171,Site 02 Hyderabad,WKX-208,55,Male,55.4,52.2,49.5,40.6,Yes,,75,No,6
+WKX-1172,Site 03 Kochi,WKX-208,55,Female,57.5,53.7,,,No,Adverse event,74,Yes,5
+WKX-1173,Site 03 Kochi,WKX-208,56,Male,53.1,40.7,40.5,39.3,Yes,,88,No,8
+WKX-1174,Site 02 Hyderabad,WKX-208,46,Female,59.0,54.6,51.1,43.7,Yes,,82,No,3
+WKX-1175,Site 04 Jaipur,WKX-208,45,Male,75.2,66.2,58.2,48.8,Yes,,85,No,4
+WKX-1176,Site 01 Pune,WKX-208,48,Male,54.3,50.9,40.6,29.5,Yes,,100,No,5
+WKX-1177,Site 01 Pune,Placebo,55,Female,48.9,49.7,51.7,49.9,Yes,,92,No,11
+WKX-1178,Site 02 Hyderabad,WKX-208,43,Female,51.9,32.9,35.8,31.2,Yes,,85,No,7
+WKX-1179,Site 03 Kochi,Placebo,62,Female,89.8,78.5,68.1,76.0,Yes,,88,No,9
+WKX-1180,Site 04 Jaipur,Placebo,57,Female,61.5,49.1,56.6,55.5,Yes,,96,Yes,5
+WKX-1181,Site 01 Pune,Placebo,56,Female,40.0,34.8,42.1,37.8,Yes,,92,No,10
+WKX-1182,Site 02 Hyderabad,Placebo,57,Female,56.6,52.6,52.6,45.9,Yes,,90,No,14
+WKX-1183,Site 04 Jaipur,WKX-208,48,Female,80.2,66.4,54.4,,No,Withdrew consent,82,Yes,4
+WKX-1184,Site 04 Jaipur,Placebo,39,Female,59.2,51.8,59.4,50.6,Yes,,87,No,5
+WKX-1185,Site 01 Pune,Placebo,51,Male,46.8,37.1,38.7,35.7,Yes,,89,Yes,6
+WKX-1186,Site 02 Hyderabad,WKX-208,63,Male,68.3,63.1,51.9,47.9,Yes,,82,No,2
+WKX-1187,Site 04 Jaipur,WKX-208,38,Female,83.7,67.0,71.6,65.1,Yes,,95,No,3
+WKX-1188,Site 04 Jaipur,WKX-208,51,Female,72.9,58.5,49.0,44.7,Yes,,87,Yes,5
+WKX-1189,Site 01 Pune,WKX-208,57,Female,62.1,56.3,57.6,55.9,Yes,,78,No,6
+WKX-1190,Site 02 Hyderabad,WKX-208,39,Female,75.2,70.4,62.8,63.5,Yes,,88,No,6
+WKX-1191,Site 03 Kochi,WKX-208,47,Male,57.0,48.2,42.3,42.6,Yes,,90,Yes,4
+WKX-1192,Site 02 Hyderabad,Placebo,33,Female,88.1,84.5,78.6,,No,Lack of effect,94,No,7
+WKX-1193,Site 01 Pune,WKX-208,48,Male,61.5,59.3,61.7,61.5,Yes,,91,No,5
+WKX-1194,Site 01 Pune,WKX-208,46,Male,76.0,66.9,70.5,51.0,Yes,,96,Yes,4
+WKX-1195,Site 03 Kochi,Placebo,63,Female,71.7,64.2,73.1,66.7,Yes,,91,No,10
+WKX-1196,Site 02 Hyderabad,WKX-208,41,Male,55.0,40.2,43.1,50.8,Yes,,90,No,9
+WKX-1197,Site 01 Pune,Placebo,53,Female,75.1,73.8,67.0,64.3,Yes,,80,No,4
+WKX-1198,Site 02 Hyderabad,Placebo,30,Male,66.4,70.4,66.5,82.5,Yes,,95,Yes,12
+WKX-1199,Site 03 Kochi,WKX-208,55,Female,77.8,57.9,55.6,42.4,Yes,,92,No,6
+WKX-1200,Site 04 Jaipur,Placebo,58,Female,62.9,68.4,56.4,57.9,Yes,,97,No,11
+WKX-1201,Site 01 Pune,Placebo,54,Female,68.9,68.8,62.8,51.1,Yes,,93,No,10
+WKX-1202,Site 03 Kochi,Placebo,43,Male,61.0,57.9,43.2,40.8,Yes,,88,No,3
+WKX-1203,Site 01 Pune,WKX-208,53,Female,83.9,86.7,71.8,73.0,Yes,,85,No,6
+WKX-1204,Site 04 Jaipur,WKX-208,61,Male,74.5,73.5,53.1,59.1,Yes,,88,No,3
+WKX-1205,Site 01 Pune,WKX-208,36,Female,68.7,59.5,56.0,45.5,Yes,,79,Yes,1
+WKX-1206,Site 02 Hyderabad,WKX-208,42,Female,68.5,63.3,60.2,60.4,Yes,,93,No,2
+WKX-1207,Site 04 Jaipur,WKX-208,68,Male,60.8,57.1,54.0,54.3,Yes,,80,No,6
+WKX-1208,Site 04 Jaipur,WKX-208,42,Male,69.9,67.0,62.7,56.9,Yes,,100,Yes,7
+WKX-1209,Site 01 Pune,WKX-208,38,Female,63.0,52.9,52.6,46.6,Yes,,100,No,1
+WKX-1210,Site 04 Jaipur,WKX-208,52,Female,61.5,53.7,53.0,39.6,Yes,,82,No,1
+WKX-1211,Site 03 Kochi,Placebo,43,Male,57.7,59.3,52.1,46.3,Yes,,87,Yes,10
+WKX-1212,Site 04 Jaipur,Placebo,55,Female,66.3,68.2,60.4,64.9,Yes,,95,Yes,8
+WKX-1213,Site 01 Pune,Placebo,61,Female,55.3,53.2,43.6,,No,Lack of effect,87,No,8
+WKX-1214,Site 02 Hyderabad,WKX-208,70,Female,58.0,51.9,51.0,60.2,Yes,,75,No,3
+WKX-1215,Site 02 Hyderabad,WKX-208,36,Female,60.0,52.4,44.5,48.0,Yes,,90,Yes,5
+WKX-1216,Site 04 Jaipur,WKX-208,59,Female,64.2,73.5,59.1,60.8,Yes,,99,Yes,5
+WKX-1217,Site 01 Pune,Placebo,43,Female,60.5,51.0,47.1,44.2,Yes,,80,No,8
+WKX-1218,Site 01 Pune,Placebo,35,Female,65.9,59.8,54.1,57.0,Yes,,85,No,10
+WKX-1219,Site 03 Kochi,WKX-208,40,Female,64.5,63.2,56.9,55.6,Yes,,79,No,2
+WKX-1220,Site 04 Jaipur,Placebo,53,Male,62.3,54.4,41.4,49.1,Yes,,81,No,10
+WKX-1221,Site 01 Pune,Placebo,42,Female,59.1,59.6,51.1,46.9,Yes,,95,No,6
+WKX-1222,Site 02 Hyderabad,Placebo,41,Female,71.9,78.4,67.0,63.9,Yes,,76,No,9
+WKX-1223,Site 03 Kochi,WKX-208,44,Female,61.1,52.5,43.1,34.4,Yes,,92,Yes,4
+WKX-1224,Site 04 Jaipur,Placebo,57,Female,54.8,54.1,40.8,46.5,Yes,,86,Yes,13
+WKX-1225,Site 04 Jaipur,Placebo,62,Female,72.3,67.3,66.1,73.9,Yes,,92,No,12
+WKX-1226,Site 01 Pune,Placebo,51,Male,43.5,36.5,42.9,40.0,Yes,,84,No,11
+WKX-1227,Site 03 Kochi,Placebo,42,Male,67.3,56.6,64.4,52.8,Yes,,88,No,8
+WKX-1228,Site 04 Jaipur,Placebo,58,Male,66.4,72.2,62.9,63.9,Yes,,90,No,9
+WKX-1229,Site 01 Pune,WKX-208,30,Male,66.7,65.0,55.2,45.7,Yes,,100,No,3
+WKX-1230,Site 02 Hyderabad,WKX-208,47,Male,72.4,64.2,53.5,44.0,Yes,,97,Yes,2
+WKX-1231,Site 04 Jaipur,WKX-208,57,Male,64.6,58.9,48.0,58.9,Yes,,97,Yes,6
+WKX-1232,Site 04 Jaipur,Placebo,70,Male,64.9,68.7,73.0,77.0,Yes,,87,No,9
+WKX-1233,Site 01 Pune,WKX-208,55,Female,65.5,59.0,57.0,41.9,Yes,,86,No,5
+WKX-1234,Site 02 Hyderabad,Placebo,61,Male,79.7,69.0,66.8,71.1,Yes,,83,Yes,9
+WKX-1235,Site 03 Kochi,Placebo,52,Female,65.2,69.8,60.5,,No,Withdrew consent,91,No,10
+WKX-1236,Site 04 Jaipur,WKX-208,45,Male,56.3,41.8,45.8,44.6,Yes,,83,No,6
+WKX-1237,Site 01 Pune,Placebo,30,Male,75.9,77.3,72.3,81.1,Yes,,97,Yes,6
+WKX-1238,Site 04 Jaipur,WKX-208,44,Female,54.5,46.2,38.4,44.6,Yes,,88,Yes,4
+WKX-1239,Site 03 Kochi,Placebo,46,Female,62.8,59.4,54.6,50.1,Yes,,87,No,13
+WKX-1240,Site 04 Jaipur,Placebo,67,Male,51.0,45.7,44.7,31.9,Yes,,89,No,8
+WKX-1241,Site 04 Jaipur,Placebo,39,Male,74.4,77.1,69.3,74.0,Yes,,98,Yes,9
+WKX-1242,Site 02 Hyderabad,WKX-208,54,Female,69.1,59.2,61.7,54.1,Yes,,77,No,8
+WKX-1243,Site 03 Kochi,Placebo,38,Female,65.0,71.1,71.6,63.1,Yes,,88,No,8
+WKX-1244,Site 04 Jaipur,WKX-208,47,Female,61.6,48.6,34.9,30.7,Yes,,94,No,5
+WKX-1245,Site 01 Pune,Placebo,69,Male,51.7,46.0,47.5,,No,Lack of effect,89,No,13
+WKX-1246,Site 03 Kochi,WKX-208,45,Female,84.2,75.2,73.7,71.9,Yes,,88,No,6
+WKX-1247,Site 03 Kochi,WKX-208,56,Female,60.0,54.7,53.6,57.0,Yes,,67,Yes,3
+WKX-1248,Site 04 Jaipur,Placebo,46,Male,76.8,79.0,79.0,81.8,Yes,,92,Yes,9
+WKX-1249,Site 01 Pune,WKX-208,30,Male,62.9,57.4,52.6,52.8,Yes,,80,Yes,1
+WKX-1250,Site 02 Hyderabad,Placebo,45,Male,75.6,73.5,69.7,67.8,Yes,,89,No,7
+WKX-1251,Site 02 Hyderabad,Placebo,58,Male,68.0,69.8,74.2,66.8,Yes,,94,Yes,10
+WKX-1252,Site 04 Jaipur,Placebo,75,Female,71.8,56.8,63.3,59.5,Yes,,83,No,8
+WKX-1253,Site 01 Pune,WKX-208,52,Female,75.9,67.8,62.1,49.9,Yes,,85,No,4
+WKX-1254,Site 02 Hyderabad,WKX-208,75,Female,71.5,62.2,49.1,,No,Withdrew consent,79,No,5
+WKX-1255,Site 03 Kochi,Placebo,45,Female,70.3,63.9,52.9,59.9,Yes,,90,No,2
+WKX-1256,Site 04 Jaipur,WKX-208,66,Female,77.1,70.8,74.0,67.2,Yes,,93,Yes,7
+WKX-1257,Site 01 Pune,Placebo,55,Female,71.1,61.7,56.6,60.1,Yes,,73,No,8
+WKX-1258,Site 02 Hyderabad,WKX-208,31,Male,58.7,52.7,55.6,41.9,Yes,,92,No,2
+WKX-1259,Site 04 Jaipur,Placebo,47,Female,76.8,69.6,61.3,67.0,Yes,,100,No,5
+WKX-1260,Site 04 Jaipur,WKX-208,54,Female,65.5,55.7,52.6,43.7,Yes,,83,Yes,9
+WKX-1261,Site 01 Pune,WKX-208,42,Female,62.6,55.4,50.8,42.8,Yes,,87,No,4
+WKX-1262,Site 02 Hyderabad,Placebo,57,Female,60.4,65.6,52.9,52.6,Yes,,76,No,8
+WKX-1263,Site 02 Hyderabad,Placebo,57,Female,60.5,,,,No,Lack of effect,,No,9
+WKX-1264,Site 03 Kochi,WKX-208,42,Female,68.2,58.1,61.4,57.5,Yes,,90,No,3
+WKX-1265,Site 01 Pune,WKX-208,62,Male,70.3,65.1,56.0,56.5,Yes,,96,Yes,5
+WKX-1266,Site 02 Hyderabad,Placebo,44,Female,64.7,60.7,53.7,55.1,Yes,,92,No,6
+WKX-1267,Site 03 Kochi,Placebo,59,Male,57.6,47.4,42.8,43.8,Yes,,94,No,6
+WKX-1268,Site 04 Jaipur,WKX-208,36,Female,78.5,69.3,62.8,59.3,Yes,,90,No,2
+WKX-1269,Site 01 Pune,Placebo,32,Female,61.3,57.1,50.7,47.7,Yes,,100,No,3
+WKX-1270,Site 02 Hyderabad,WKX-208,30,Female,48.8,36.9,32.1,28.9,Yes,,98,No,7
+WKX-1271,Site 03 Kochi,WKX-208,46,Male,70.6,67.0,54.3,57.5,Yes,,88,No,5
+WKX-1272,Site 04 Jaipur,Placebo,57,Male,49.6,42.3,42.3,28.9,Yes,,79,No,10
+WKX-1273,Site 01 Pune,WKX-208,50,Female,68.3,65.0,62.8,58.4,Yes,,97,Yes,4
+WKX-1274,Site 02 Hyderabad,WKX-208,48,Female,55.2,53.4,50.1,,No,Lack of effect,80,No,5
+WKX-1275,Site 03 Kochi,Placebo,64,Male,54.7,53.5,47.7,51.5,Yes,,85,No,9
+WKX-1276,Site 04 Jaipur,Placebo,33,Male,61.2,58.1,52.5,48.6,Yes,,98,Yes,7
+WKX-1277,Site 01 Pune,WKX-208,44,Male,55.2,44.1,47.2,40.8,Yes,,98,No,4
+WKX-1278,Site 02 Hyderabad,WKX-208,36,Female,79.5,76.7,64.3,63.7,Yes,,91,No,1
+WKX-1279,Site 03 Kochi,Placebo,44,Male,65.1,62.2,51.5,,No,Lack of effect,91,No,12
+WKX-1280,Site 04 Jaipur,WKX-208,50,Female,47.2,39.5,31.6,22.2,Yes,,85,No,7
+WKX-1281,Site 01 Pune,Placebo,51,Female,62.3,53.3,57.7,60.4,Yes,,90,No,8
+WKX-1282,Site 02 Hyderabad,Placebo,30,Male,75.0,65.0,59.0,58.1,Yes,,92,No,5
+WKX-1283,Site 03 Kochi,WKX-208,51,Male,71.2,57.2,41.6,34.4,Yes,,82,No,1
+WKX-1284,Site 02 Hyderabad,Placebo,54,Male,62.6,51.0,58.8,41.3,Yes,,83,No,12
+WKX-1285,Site 01 Pune,Placebo,64,Male,81.2,70.6,73.3,71.5,Yes,,90,No,6
+WKX-1286,Site 04 Jaipur,Placebo,56,Female,51.5,57.6,44.3,51.6,Yes,,84,No,13
+WKX-1287,Site 03 Kochi,Placebo,54,Male,67.3,72.8,73.2,71.8,Yes,,91,Yes,7
+WKX-1288,Site 02 Hyderabad,Placebo,52,Female,74.3,66.4,64.4,66.2,Yes,,93,Yes,7
+WKX-1289,Site 01 Pune,Placebo,62,Male,58.4,54.8,56.0,58.8,Yes,,92,No,8
+WKX-1290,Site 02 Hyderabad,Placebo,66,Male,65.6,64.0,71.6,69.1,Yes,,97,Yes,10
+WKX-1291,Site 03 Kochi,Placebo,44,Male,57.2,53.9,43.4,44.7,Yes,,82,Yes,7
+WKX-1292,Site 02 Hyderabad,Placebo,58,Female,50.1,49.3,40.3,42.7,Yes,,78,No,9
+WKX-1293,Site 01 Pune,WKX-208,43,Female,61.5,52.4,42.6,34.9,Yes,,86,No,1
+WKX-1294,Site 02 Hyderabad,Placebo,59,Female,55.7,57.7,56.3,50.3,Yes,,83,No,8
+WKX-1295,Site 03 Kochi,Placebo,57,Male,59.1,52.0,51.8,57.8,Yes,,78,No,5
+WKX-1296,Site 04 Jaipur,Placebo,45,Female,61.7,56.3,44.5,35.7,Yes,,100,Yes,11
+WKX-1297,Site 01 Pune,Placebo,50,Female,64.7,57.7,43.1,52.6,Yes,,84,No,2
+WKX-1298,Site 04 Jaipur,WKX-208,62,Female,67.7,61.5,57.8,54.0,Yes,,89,No,7
+WKX-1299,Site 03 Kochi,Placebo,57,Female,69.9,63.3,61.8,,No,Lack of effect,98,No,6
+WKX-1300,Site 04 Jaipur,Placebo,38,Female,66.0,59.4,60.6,51.6,Yes,,74,No,7
+WKX-1301,Site 04 Jaipur,WKX-208,46,Female,87.4,84.7,85.9,,No,Lost to follow-up,89,Yes,1
+WKX-1302,Site 02 Hyderabad,Placebo,60,Female,64.2,59.4,58.0,,No,Withdrew consent,93,No,7
+WKX-1303,Site 03 Kochi,WKX-208,66,Male,51.6,39.2,,,No,Withdrew consent,88,No,9
+WKX-1304,Site 01 Pune,WKX-208,40,Female,62.0,56.2,41.1,40.0,Yes,,81,No,8
+WKX-1305,Site 01 Pune,Placebo,58,Female,65.4,61.7,56.3,53.3,Yes,,82,No,7
+WKX-1306,Site 02 Hyderabad,Placebo,43,Male,57.7,53.3,43.8,,No,Adverse event,100,Yes,10
+WKX-1307,Site 02 Hyderabad,WKX-208,45,Male,66.1,65.9,64.2,56.5,Yes,,83,No,9
+WKX-1308,Site 04 Jaipur,WKX-208,38,Female,73.7,65.7,60.9,59.1,Yes,,87,Yes,4
+WKX-1309,Site 04 Jaipur,WKX-208,46,Female,65.5,60.0,57.4,52.5,Yes,,100,No,1
+WKX-1310,Site 02 Hyderabad,Placebo,53,Female,61.7,62.4,56.7,48.7,Yes,,85,No,2
+WKX-1311,Site 02 Hyderabad,WKX-208,48,Female,77.5,68.8,71.3,61.5,Yes,,95,No,2
+WKX-1312,Site 04 Jaipur,Placebo,44,Female,71.4,72.0,58.3,57.7,Yes,,81,No,8
+WKX-1313,Site 01 Pune,Placebo,45,Male,66.5,,,,No,Lack of effect,,No,5
+WKX-1314,Site 02 Hyderabad,Placebo,44,Male,63.8,61.4,57.7,54.3,Yes,,84,No,4
+WKX-1315,Site 03 Kochi,Placebo,54,Male,60.1,52.0,55.9,62.4,Yes,,99,No,2
+WKX-1316,Site 04 Jaipur,WKX-208,59,Male,49.7,38.1,38.3,39.5,Yes,,85,No,4
+WKX-1317,Site 01 Pune,Placebo,62,Male,62.4,56.1,,,No,Withdrew consent,81,No,10
+WKX-1318,Site 02 Hyderabad,WKX-208,61,Male,62.3,52.8,55.1,57.8,Yes,,91,No,3
+WKX-1319,Site 01 Pune,Placebo,42,Female,66.0,60.6,55.5,55.5,Yes,,100,No,14
+WKX-1320,Site 03 Kochi,WKX-208,41,Female,73.2,67.1,77.4,68.4,Yes,,81,Yes,2
+WKX-1321,Site 01 Pune,WKX-208,58,Female,62.9,51.0,34.3,37.5,Yes,,87,No,5
+WKX-1322,Site 02 Hyderabad,Placebo,53,Female,68.8,60.8,56.6,56.0,Yes,,93,No,6
+WKX-1323,Site 03 Kochi,WKX-208,44,Male,56.7,,,,No,Lost to follow-up,,No,6
+WKX-1324,Site 04 Jaipur,Placebo,68,Female,46.7,40.9,46.9,,No,Lost to follow-up,95,No,3
+WKX-1325,Site 01 Pune,Placebo,41,Male,77.3,73.6,69.4,71.7,Yes,,84,No,6
+WKX-1326,Site 02 Hyderabad,WKX-208,54,Female,75.6,62.0,54.3,54.5,Yes,,93,No,5
+WKX-1327,Site 03 Kochi,WKX-208,55,Female,79.9,66.8,76.2,76.5,Yes,,83,No,3
+WKX-1328,Site 04 Jaipur,Placebo,53,Male,58.9,62.9,53.8,62.7,Yes,,92,No,12
+WKX-1329,Site 04 Jaipur,Placebo,43,Female,54.3,46.7,37.0,39.6,Yes,,84,Yes,4
+WKX-1330,Site 03 Kochi,Placebo,67,Female,71.0,72.4,69.4,67.1,Yes,,95,No,9
+WKX-1331,Site 01 Pune,WKX-208,52,Female,46.8,37.5,30.0,28.1,Yes,,87,Yes,3
+WKX-1332,Site 04 Jaipur,Placebo,63,Female,60.5,61.0,44.2,44.4,Yes,,100,No,10
+WKX-1333,Site 01 Pune,WKX-208,51,Female,63.6,51.9,57.2,53.7,Yes,,85,No,6
+WKX-1334,Site 02 Hyderabad,WKX-208,59,Female,64.0,57.7,53.5,48.9,Yes,,92,Yes,4
+WKX-1335,Site 03 Kochi,Placebo,52,Female,71.8,63.5,63.5,58.0,Yes,,82,No,6
+WKX-1336,Site 04 Jaipur,Placebo,53,Female,60.8,53.4,58.7,56.3,Yes,,85,No,11
+WKX-1337,Site 01 Pune,Placebo,43,Male,71.0,85.3,69.8,68.1,Yes,,80,No,5
+WKX-1338,Site 02 Hyderabad,Placebo,65,Male,65.4,58.9,50.8,54.4,Yes,,94,No,6
+WKX-1339,Site 03 Kochi,WKX-208,32,Female,68.4,57.0,54.1,,No,Lost to follow-up,92,No,5
+WKX-1340,Site 04 Jaipur,WKX-208,58,Female,75.4,70.2,66.4,67.9,Yes,,89,No,4
+WKX-1341,Site 01 Pune,Placebo,51,Male,55.6,46.4,40.5,30.6,Yes,,85,Yes,6
+WKX-1342,Site 02 Hyderabad,WKX-208,35,Female,63.7,45.7,50.0,41.7,Yes,,67,No,4
+WKX-1343,Site 03 Kochi,Placebo,48,Female,74.6,70.1,65.4,72.8,Yes,,78,No,6
+WKX-1344,Site 02 Hyderabad,WKX-208,51,Male,68.0,67.0,60.4,51.5,Yes,,73,Yes,3
+WKX-1345,Site 04 Jaipur,WKX-208,44,Female,62.1,54.9,47.1,37.3,Yes,,85,No,3
+WKX-1346,Site 01 Pune,Placebo,68,Female,88.8,89.8,91.2,90.9,Yes,,99,No,8
+WKX-1347,Site 02 Hyderabad,WKX-208,51,Male,68.7,68.1,66.4,68.6,Yes,,88,No,5
+WKX-1348,Site 01 Pune,Placebo,60,Female,75.0,73.8,77.2,71.8,Yes,,80,No,6
+WKX-1349,Site 01 Pune,WKX-208,48,Female,85.6,81.8,71.2,74.2,Yes,,83,No,2
+WKX-1350,Site 02 Hyderabad,WKX-208,57,Female,74.3,62.7,47.2,52.4,Yes,,100,No,2
+WKX-1351,Site 03 Kochi,WKX-208,70,Female,54.9,49.5,37.1,36.1,Yes,,77,Yes,6
+WKX-1352,Site 04 Jaipur,WKX-208,65,Male,60.5,56.9,58.3,51.6,Yes,,92,No,2
+WKX-1353,Site 01 Pune,Placebo,47,Male,53.3,48.2,56.2,53.9,Yes,,94,No,4
+WKX-1354,Site 02 Hyderabad,Placebo,56,Male,77.0,65.0,57.4,63.7,Yes,,95,No,6
+WKX-1355,Site 03 Kochi,WKX-208,46,Female,53.8,43.0,32.9,28.8,Yes,,94,No,3
+WKX-1356,Site 04 Jaipur,WKX-208,54,Male,60.7,58.4,56.3,49.1,Yes,,100,Yes,4
+WKX-1357,Site 01 Pune,Placebo,61,Female,60.8,58.2,44.1,47.8,Yes,,86,No,4
+WKX-1358,Site 03 Kochi,Placebo,67,Female,77.3,66.2,64.6,59.1,Yes,,74,Yes,9
+WKX-1359,Site 02 Hyderabad,WKX-208,41,Female,49.3,50.5,36.5,50.8,Yes,,78,No,7
+WKX-1360,Site 04 Jaipur,WKX-208,57,Male,58.1,47.6,38.3,20.9,Yes,,84,No,5
+WKX-1361,Site 01 Pune,Placebo,54,Male,58.4,60.9,48.9,43.0,Yes,,88,No,6
+WKX-1362,Site 02 Hyderabad,Placebo,65,Male,75.8,73.1,77.1,74.6,Yes,,87,Yes,7
+WKX-1363,Site 03 Kochi,Placebo,47,Female,60.7,51.5,47.2,42.0,Yes,,77,No,10
+WKX-1364,Site 02 Hyderabad,WKX-208,41,Female,81.3,73.8,71.6,70.6,Yes,,87,No,3
+WKX-1365,Site 01 Pune,WKX-208,47,Male,60.2,63.8,39.8,47.1,Yes,,88,No,3
+WKX-1366,Site 02 Hyderabad,Placebo,51,Female,57.8,57.1,51.9,53.9,Yes,,89,No,13
+WKX-1367,Site 03 Kochi,Placebo,70,Female,60.7,44.0,54.2,57.5,Yes,,92,Yes,8
+WKX-1368,Site 04 Jaipur,Placebo,52,Female,66.8,65.8,,,No,Adverse event,91,Yes,7
+WKX-1369,Site 02 Hyderabad,WKX-208,55,Female,57.5,48.1,37.3,38.5,Yes,,88,No,7
+WKX-1370,Site 02 Hyderabad,WKX-208,50,Female,70.3,56.6,60.1,55.8,Yes,,95,No,4
+WKX-1371,Site 03 Kochi,Placebo,75,Male,79.0,79.5,71.3,76.5,Yes,,85,Yes,11
+WKX-1372,Site 04 Jaipur,Placebo,52,Male,48.5,42.4,46.2,49.3,Yes,,95,No,7
+WKX-1373,Site 01 Pune,Placebo,64,Male,55.3,,,,No,Lack of effect,,No,3
+WKX-1374,Site 02 Hyderabad,WKX-208,53,Male,57.0,52.7,50.1,50.6,Yes,,83,Yes,2
+WKX-1375,Site 03 Kochi,WKX-208,46,Female,61.1,57.1,52.7,48.5,Yes,,83,Yes,5
+WKX-1376,Site 04 Jaipur,Placebo,67,Male,73.4,70.2,64.5,69.2,Yes,,91,No,11
+WKX-1377,Site 01 Pune,WKX-208,51,Female,74.6,57.8,63.2,61.0,Yes,,88,No,10
+WKX-1378,Site 02 Hyderabad,Placebo,42,Female,67.9,54.8,57.7,56.0,Yes,,88,No,8
+WKX-1379,Site 02 Hyderabad,Placebo,64,Female,72.7,59.0,51.1,46.3,Yes,,82,No,12
+WKX-1380,Site 04 Jaipur,WKX-208,49,Female,75.2,72.1,69.0,64.4,Yes,,78,Yes,6
+WKX-1381,Site 01 Pune,Placebo,53,Male,59.6,46.3,48.7,49.4,Yes,,92,No,8
+WKX-1382,Site 02 Hyderabad,Placebo,48,Female,54.1,42.3,35.3,32.1,Yes,,72,No,11
+WKX-1383,Site 03 Kochi,WKX-208,56,Female,57.9,46.6,48.7,37.1,Yes,,89,No,3
+WKX-1384,Site 04 Jaipur,Placebo,42,Male,53.6,48.2,44.0,33.5,Yes,,83,Yes,7
+WKX-1385,Site 01 Pune,Placebo,52,Male,73.9,76.8,71.5,65.8,Yes,,87,No,6
+WKX-1386,Site 02 Hyderabad,WKX-208,63,Female,70.3,65.2,67.2,61.5,Yes,,84,No,7
+WKX-1387,Site 04 Jaipur,Placebo,65,Female,52.5,,,,No,Withdrew consent,,No,5
+WKX-1388,Site 04 Jaipur,WKX-208,58,Male,57.5,42.4,43.7,42.1,Yes,,77,Yes,6
+WKX-1389,Site 01 Pune,Placebo,57,Male,59.4,54.5,56.5,57.7,Yes,,91,No,12
+WKX-1390,Site 03 Kochi,Placebo,48,Female,58.4,,,,No,Lack of effect,,No,14
+WKX-1391,Site 04 Jaipur,WKX-208,45,Female,69.7,57.2,,,No,Lost to follow-up,85,Yes,4
+WKX-1392,Site 04 Jaipur,Placebo,56,Male,55.2,49.7,42.0,50.1,Yes,,93,Yes,10
+WKX-1393,Site 01 Pune,Placebo,66,Female,68.8,65.8,70.8,65.6,Yes,,100,No,4
+WKX-1394,Site 04 Jaipur,Placebo,45,Female,52.6,45.5,48.3,45.5,Yes,,82,No,6
+WKX-1395,Site 03 Kochi,WKX-208,63,Female,50.4,42.8,38.8,33.9,Yes,,100,No,5
+WKX-1396,Site 04 Jaipur,WKX-208,60,Male,75.6,66.9,61.6,51.1,Yes,,87,No,3
+WKX-1397,Site 01 Pune,Placebo,34,Female,68.6,68.0,60.1,61.0,Yes,,77,No,4
+WKX-1398,Site 02 Hyderabad,Placebo,45,Male,64.8,55.9,57.8,43.9,Yes,,89,No,9
+WKX-1399,Site 03 Kochi,WKX-208,48,Female,62.1,53.5,56.3,54.6,Yes,,89,No,2
+WKX-1400,Site 01 Pune,WKX-208,57,Female,59.4,62.2,54.1,49.6,Yes,,89,Yes,2
+WKX-1401,Site 03 Kochi,WKX-208,67,Female,54.8,57.5,66.8,57.4,Yes,,85,No,5
+WKX-1402,Site 01 Pune,WKX-208,45,Female,71.7,70.0,77.0,71.7,Yes,,98,No,10
+WKX-1403,Site 01 Pune,Placebo,53,Female,83.2,84.4,87.6,86.9,Yes,,100,Yes,2
+WKX-1404,Site 04 Jaipur,WKX-208,75,Female,81.9,77.3,70.5,60.7,Yes,,76,Yes,7
+WKX-1405,Site 02 Hyderabad,WKX-208,45,Female,65.6,64.1,57.0,57.2,Yes,,83,No,5
+WKX-1406,Site 02 Hyderabad,WKX-208,46,Female,76.3,69.8,62.2,63.1,Yes,,80,No,5
+WKX-1407,Site 04 Jaipur,WKX-208,44,Female,78.5,62.4,55.5,54.1,Yes,,83,No,4
+WKX-1408,Site 04 Jaipur,Placebo,51,Female,48.4,35.7,40.3,27.5,Yes,,90,No,8
+WKX-1409,Site 01 Pune,Placebo,63,Female,48.9,55.0,33.6,39.9,Yes,,91,No,5
+WKX-1410,Site 02 Hyderabad,Placebo,31,Male,61.2,55.7,59.0,47.1,Yes,,86,Yes,11
+WKX-1411,Site 03 Kochi,WKX-208,46,Female,62.4,67.5,59.0,58.1,Yes,,78,No,8
+WKX-1412,Site 04 Jaipur,WKX-208,49,Female,64.2,52.3,53.7,45.7,Yes,,82,No,6
+WKX-1413,Site 01 Pune,WKX-208,51,Female,67.1,52.2,54.4,51.1,Yes,,100,Yes,4
+WKX-1414,Site 02 Hyderabad,Placebo,30,Male,69.1,61.3,65.6,59.7,Yes,,100,Yes,5
+WKX-1415,Site 01 Pune,WKX-208,61,Female,78.9,64.8,70.4,58.5,Yes,,88,Yes,9
+WKX-1416,Site 04 Jaipur,WKX-208,46,Female,86.4,82.3,68.9,68.8,Yes,,93,No,5
+WKX-1417,Site 01 Pune,WKX-208,55,Male,71.3,54.3,46.1,42.1,Yes,,84,No,12
+WKX-1418,Site 02 Hyderabad,Placebo,69,Female,56.4,56.5,55.1,57.4,Yes,,91,Yes,7
+WKX-1419,Site 04 Jaipur,Placebo,59,Female,67.9,60.0,43.7,49.2,Yes,,90,Yes,8
+WKX-1420,Site 04 Jaipur,WKX-208,66,Female,66.1,69.2,68.2,57.8,Yes,,84,Yes,2
