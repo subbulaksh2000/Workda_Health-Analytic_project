@@ -1,0 +1,41 @@
+SKU,Product,Category,Critical,LeadTimeDays,UnitCostINR,OrderingCostINR,AnnualHoldingRate,ShelfLifeDays,ServiceLevelTarget,CurrentStockUnits
+SKU-001,Amoxicillin 500 mg capsule (strip of 10),Antibiotic,Yes,14,48,300,0.21,730,0.98,122
+SKU-002,Azithromycin 500 mg tablet (strip of 3),Antibiotic,Yes,3,55,300,0.22,730,0.98,374
+SKU-003,Ceftriaxone 1 g injection (vial),Antibiotic,Yes,3,42,150,0.26,730,0.99,141
+SKU-004,Cefixime 200 mg tablet (strip of 10),Antibiotic,Yes,4,70,200,0.22,730,0.99,190
+SKU-005,Doxycycline 100 mg capsule (strip of 10),Antibiotic,Yes,3,30,150,0.2,730,0.98,83
+SKU-006,Insulin glargine 100 units/mL pen (3 mL),Diabetes,Yes,3,410,250,0.18,540,0.98,136
+SKU-007,Human insulin 30/70 vial (10 mL),Diabetes,Yes,14,160,200,0.27,540,0.99,128
+SKU-008,Metformin 500 mg tablet (strip of 20),Diabetes,Yes,10,22,250,0.23,1095,0.99,1285
+SKU-009,Glimepiride 2 mg tablet (strip of 10),Diabetes,Yes,10,20,200,0.27,1095,0.99,447
+SKU-010,Amlodipine 5 mg tablet (strip of 15),Heart and blood pressure,Yes,7,15,250,0.28,1095,0.98,335
+SKU-011,Telmisartan 40 mg tablet (strip of 15),Heart and blood pressure,Yes,7,40,150,0.19,1095,0.99,697
+SKU-012,Atorvastatin 10 mg tablet (strip of 15),Heart and blood pressure,Yes,14,35,300,0.21,730,0.99,813
+SKU-013,Clopidogrel 75 mg tablet (strip of 10),Heart and blood pressure,Yes,7,32,300,0.23,730,0.98,323
+SKU-014,Furosemide 40 mg tablet (strip of 15),Heart and blood pressure,Yes,5,9,350,0.26,1095,0.98,53
+SKU-015,Levothyroxine 50 mcg tablet (bottle of 100),Hormone,Yes,7,115,250,0.21,540,0.98,208
+SKU-016,Salbutamol 100 mcg inhaler (200 doses),Respiratory,Yes,5,140,200,0.21,730,0.98,218
+SKU-017,Budesonide + formoterol inhaler (120 doses),Respiratory,Yes,5,380,200,0.22,730,0.99,64
+SKU-018,Levetiracetam 500 mg tablet (strip of 10),Neurology,Yes,7,95,300,0.22,1095,0.98,40
+SKU-019,Rifampicin + isoniazid tablet (strip of 10),Tuberculosis,Yes,10,45,400,0.2,730,0.98,17
+SKU-020,Oral rehydration salts sachet,Gastrointestinal,No,4,20,200,0.24,1095,0.9,394
+SKU-021,Pantoprazole 40 mg tablet (strip of 15),Gastrointestinal,No,4,30,300,0.24,1095,0.95,465
+SKU-022,Ondansetron 4 mg tablet (strip of 10),Gastrointestinal,No,7,22,250,0.21,1095,0.95,50
+SKU-023,Loperamide 2 mg capsule (strip of 10),Gastrointestinal,No,7,18,250,0.2,1095,0.95,87
+SKU-024,Paracetamol 650 mg tablet (strip of 15),Pain and fever,No,14,18,150,0.22,1095,0.95,1101
+SKU-025,Ibuprofen 400 mg tablet (strip of 15),Pain and fever,No,3,14,350,0.25,1095,0.95,466
+SKU-026,Diclofenac gel 30 g,Pain and fever,No,4,65,400,0.21,730,0.9,249
+SKU-027,Cetirizine 10 mg tablet (strip of 10),Allergy,No,21,10,200,0.23,1095,0.95,325
+SKU-028,Levocetirizine 5 mg tablet (strip of 10),Allergy,No,10,12,300,0.23,1095,0.9,143
+SKU-029,"Cough syrup, dextromethorphan (100 mL)",Cold and cough,No,7,85,150,0.19,730,0.95,127
+SKU-030,Saline nasal spray (20 mL),Cold and cough,No,10,70,300,0.25,730,0.95,88
+SKU-031,"Vitamin D3 60,000 IU capsule (pack of 4)",Vitamins,No,10,60,400,0.19,730,0.9,336
+SKU-032,Calcium + vitamin D3 tablet (strip of 15),Vitamins,No,2,55,200,0.18,730,0.9,324
+SKU-033,Multivitamin tablet (strip of 15),Vitamins,No,4,45,350,0.24,730,0.9,50
+SKU-034,Iron + folic acid tablet (strip of 30),Vitamins,No,14,25,400,0.18,1095,0.9,241
+SKU-035,Antiseptic solution (100 mL),First aid,No,5,60,200,0.28,1095,0.9,107
+SKU-036,Sterile gauze swabs (pack of 10),First aid,No,14,25,200,0.18,1825,0.9,205
+SKU-037,Adhesive bandage strips (box of 100),First aid,No,4,120,250,0.23,1825,0.9,34
+SKU-038,Glucose test strips (box of 50),Diabetes care supplies,No,3,650,250,0.26,540,0.9,21
+SKU-039,Insulin pen needles (box of 100),Diabetes care supplies,No,2,900,400,0.23,1825,0.9,43
+SKU-040,Digital thermometer,Devices,No,2,120,300,0.28,1825,0.9,41
